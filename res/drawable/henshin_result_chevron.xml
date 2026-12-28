@@ -11,7 +11,7 @@
     android:autoMirrored="true">
     <path
         android:pathData="M1.5,1.5 L6.5,7 L1.5,12.5"
-        android:strokeColor="@color/ios_secondary"
+        android:strokeColor="@color/henshin_secondary"
         android:strokeAlpha="0.65"
         android:strokeWidth="2"
         android:strokeLineCap="round"

@@ -22,7 +22,7 @@
     android:layout_height="wrap_content"
     android:paddingEnd="16dp"
     android:paddingVertical="10dp"
-    android:background="@drawable/ios_search_row"
+    android:background="@drawable/henshin_search_row"
     android:minHeight="52dp"
     android:gravity="center_vertical">
 
@@ -33,7 +33,7 @@
         android:scaleType="centerInside"
         android:layout_marginStart="@dimen/dashboard_tile_image_margin"
         android:layout_marginEnd="@dimen/dashboard_tile_image_margin"
-        android:tint="@color/ios_secondary"
+        android:tint="@color/henshin_secondary"
         android:src="@drawable/ic_restore" />
 
     <TextView
@@ -42,6 +42,6 @@
         android:layout_width="match_parent"
         android:gravity="center_vertical"
         android:textSize="17sp"
-        android:textColor="@color/ios_label" />
+        android:textColor="@color/henshin_label" />
 
 </LinearLayout>

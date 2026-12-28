@@ -33,8 +33,8 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:accessibilityHeading="true"
-            android:text="@string/ios_search_title"
-            android:textColor="@color/ios_label"
+            android:text="@string/henshin_search_title"
+            android:textColor="@color/henshin_label"
             android:textSize="34sp"
             android:textStyle="bold" />
     </Toolbar>
@@ -50,7 +50,7 @@
             android:id="@+id/list_results"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@drawable/ios_search_card"
+            android:background="@drawable/henshin_search_card"
             android:scrollbars="vertical" />
 
         <LinearLayout
@@ -65,17 +65,17 @@
                 android:layout_height="48dp"
                 android:layout_width="48dp"
                 android:importantForAccessibility="no"
-                android:tint="@color/ios_secondary"
+                android:tint="@color/henshin_secondary"
                 android:src="@drawable/ic_search_24dp" />
 
             <TextView
-                android:id="@+id/ios_search_message"
+                android:id="@+id/henshin_search_message"
                 android:layout_height="wrap_content"
                 android:layout_width="match_parent"
                 android:paddingTop="8dp"
-                android:textColor="@color/ios_secondary"
+                android:textColor="@color/henshin_secondary"
                 android:textSize="17sp"
-                android:text="@string/ios_search_prompt"
+                android:text="@string/henshin_search_prompt"
                 android:gravity="center" />
         </LinearLayout>
     </FrameLayout>
@@ -101,14 +101,14 @@
             android:paddingStart="16dp"
             android:baselineAligned="false"
             android:gravity="center_vertical"
-            android:background="@drawable/ios_search_field"
+            android:background="@drawable/henshin_search_field"
             android:elevation="2dp">
 
             <ImageView
                 android:layout_width="24dp"
                 android:layout_height="24dp"
                 android:importantForAccessibility="no"
-                android:tint="@color/ios_secondary"
+                android:tint="@color/henshin_secondary"
                 android:src="@drawable/ic_search_24dp" />
 
             <SearchView
@@ -118,14 +118,14 @@
                 android:minHeight="48dp"
                 android:iconifiedByDefault="false"
                 android:imeOptions="actionSearch|flagNoExtractUi"
-                android:queryHint="@string/ios_search_hint"
+                android:queryHint="@string/henshin_search_hint"
                 android:queryBackground="@null"
                 android:submitBackground="@null"
                 android:searchIcon="@null" />
         </LinearLayout>
 
         <Button
-            android:id="@+id/ios_cancel"
+            android:id="@+id/henshin_cancel"
             style="?android:attr/borderlessButtonStyle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -133,9 +133,9 @@
             android:paddingEnd="0dp"
             android:minWidth="48dp"
             android:minHeight="52dp"
-            android:text="@string/ios_search_cancel"
+            android:text="@string/henshin_search_cancel"
             android:textAllCaps="false"
-            android:textColor="@color/ios_accent"
+            android:textColor="@color/henshin_accent"
             android:textSize="17sp" />
     </LinearLayout>
 </LinearLayout>

@@ -26,13 +26,13 @@
     <style name="Theme.Settings.NoActionBar">
         <item name="android:windowActionBar">false</item>
         <item name="android:windowNoTitle">true</item>
-        <item name="android:windowBackground">@color/ios_bg</item>
-        <item name="android:colorBackground">@color/ios_bg</item>
-        <item name="android:colorAccent">@color/ios_accent</item>
-        <item name="android:colorControlNormal">@color/ios_secondary</item>
-        <item name="android:textColorPrimary">@color/ios_label</item>
-        <item name="android:textColorSecondary">@color/ios_secondary</item>
-        <item name="android:textColorHint">@color/ios_secondary</item>
+        <item name="android:windowBackground">@color/henshin_bg</item>
+        <item name="android:colorBackground">@color/henshin_bg</item>
+        <item name="android:colorAccent">@color/henshin_accent</item>
+        <item name="android:colorControlNormal">@color/henshin_secondary</item>
+        <item name="android:textColorPrimary">@color/henshin_label</item>
+        <item name="android:textColorSecondary">@color/henshin_secondary</item>
+        <item name="android:textColorHint">@color/henshin_secondary</item>
         <item name="android:windowSoftInputMode">adjustResize</item>
     </style>
 </resources>

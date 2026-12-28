@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Gustyx-Power
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="henshin_search_title">Search</string>
+    <string name="henshin_search_hint">Search Settings</string>
+    <string name="henshin_search_cancel">Cancel</string>
+    <string name="henshin_search_prompt">Find a setting or an app</string>
+    <color name="henshin_bg">#F2F2F7</color>
+    <color name="henshin_card">#FFFFFF</color>
+    <color name="henshin_label">#000000</color>
+    <color name="henshin_secondary">#606064</color>
+    <color name="henshin_accent">#007AFF</color>
+    <color name="henshin_pressed">#D1D1D6</color>
+    <color name="henshin_separator">#C6C6C8</color>
+    <color name="henshin_glass_edge">#FFFFFFFF</color>
+    <color name="henshin_glass_base">#FAFAFD</color>
+</resources>

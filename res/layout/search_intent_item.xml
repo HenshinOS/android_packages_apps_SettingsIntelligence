@@ -21,7 +21,7 @@
     android:minHeight="52dp"
     android:paddingVertical="12dp"
     android:paddingEnd="16dp"
-    android:background="@drawable/ios_search_row"
+    android:background="@drawable/henshin_search_row"
     android:gravity="center_vertical">
 
     <include layout="@layout/search_icon_view"/>
@@ -37,7 +37,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:textSize="17sp"
-            android:textColor="@color/ios_label" />
+            android:textColor="@color/henshin_label" />
 
         <TextView
             android:id="@android:id/summary"
@@ -45,7 +45,7 @@
             android:layout_height="wrap_content"
             android:paddingTop="2dp"
             android:textSize="14sp"
-            android:textColor="@color/ios_secondary" />
+            android:textColor="@color/henshin_secondary" />
 
         <include layout="@layout/search_breadcrumb_view"/>
     </LinearLayout>
@@ -55,5 +55,5 @@
         android:layout_height="14dp"
         android:layout_marginStart="8dp"
         android:importantForAccessibility="no"
-        android:src="@drawable/ios_result_chevron" />
+        android:src="@drawable/henshin_result_chevron" />
 </LinearLayout>

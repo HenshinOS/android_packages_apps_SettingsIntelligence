@@ -22,4 +22,4 @@
     android:layout_height="wrap_content"
     android:paddingTop="3dp"
     android:textSize="13sp"
-    android:textColor="@color/ios_secondary" />
+    android:textColor="@color/henshin_secondary" />

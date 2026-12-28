@@ -5,7 +5,7 @@
 -->
 <inset xmlns:android="http://schemas.android.com/apk/res/android" android:insetLeft="56dp">
     <shape>
-        <solid android:color="@color/ios_separator" />
+        <solid android:color="@color/henshin_separator" />
         <size android:height="0.5dp" />
     </shape>
 </inset>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Gustyx-Power
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="henshin_search_title">Pencarian</string>
+    <string name="henshin_search_hint">Telusuri Setelan</string>
+    <string name="henshin_search_cancel">Batal</string>
+    <string name="henshin_search_prompt">Cari setelan atau aplikasi</string>
+</resources>

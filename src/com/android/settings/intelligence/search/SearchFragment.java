@@ -152,7 +152,7 @@ public class SearchFragment extends Fragment implements SearchView.OnQueryTextLi
         mResultsRecyclerView.setClipToOutline(true);
         final DividerItemDecoration divider = new DividerItemDecoration(activity,
                 DividerItemDecoration.VERTICAL);
-        divider.setDrawable(activity.getDrawable(R.drawable.ios_search_divider));
+        divider.setDrawable(activity.getDrawable(R.drawable.henshin_search_divider));
         mResultsRecyclerView.addItemDecoration(divider);
         mResultsRecyclerView.addOnScrollListener(mScrollListener);
 
@@ -161,7 +161,7 @@ public class SearchFragment extends Fragment implements SearchView.OnQueryTextLi
         final Toolbar toolbar = view.findViewById(R.id.search_toolbar);
         activity.setActionBar(toolbar);
         activity.getActionBar().setDisplayShowTitleEnabled(false);
-        view.findViewById(R.id.ios_cancel).setOnClickListener(v -> activity.onNavigateUp());
+        view.findViewById(R.id.henshin_cancel).setOnClickListener(v -> activity.onNavigateUp());
 
         mSearchView = view.findViewById(R.id.search_view);
         mSearchView.setQuery(mQuery, false /* submitQuery */);
@@ -306,12 +306,12 @@ public class SearchFragment extends Fragment implements SearchView.OnQueryTextLi
 
     void onHistoryDisplayed(int count) {
         if (mShowingSavedQuery && getView() != null) {
-            showMessage(count == 0, R.string.ios_search_prompt);
+            showMessage(count == 0, R.string.henshin_search_prompt);
         }
     }
 
     private void showMessage(boolean visible, int message) {
-        final TextView text = mNoResultsView.findViewById(R.id.ios_search_message);
+        final TextView text = mNoResultsView.findViewById(R.id.henshin_search_message);
         text.setText(message);
         mNoResultsView.setVisibility(visible ? View.VISIBLE : View.GONE);
     }
