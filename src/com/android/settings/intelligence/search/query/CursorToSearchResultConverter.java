@@ -181,8 +181,7 @@ public class CursorToSearchResultConverter {
             // The white Settings glyphs normally sit on colored tiles, absent in search.
             if (drawable != null && "com.android.settings".equals(pkgName)) {
                 final String entryName = packageContext.getResources().getResourceEntryName(iconId);
-                if (entryName.startsWith("ios_glyph_")
-                        || entryName.startsWith("henshin_glyph_")) {
+                if (entryName.startsWith("henshin_glyph_")) {
                     drawable.mutate().setTint(mContext.getColor(R.color.henshin_secondary));
                 }
             }
