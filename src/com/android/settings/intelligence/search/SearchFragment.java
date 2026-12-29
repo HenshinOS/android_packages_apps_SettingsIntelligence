@@ -91,6 +91,7 @@ public class SearchFragment extends Fragment implements SearchView.OnQueryTextLi
     SearchView mSearchView;
     @VisibleForTesting
     LinearLayout mNoResultsView;
+    private HenshinSearchStyle mHenshinSearchStyle;
 
     @VisibleForTesting
     final RecyclerView.OnScrollListener mScrollListener = new RecyclerView.OnScrollListener() {
@@ -169,6 +170,9 @@ public class SearchFragment extends Fragment implements SearchView.OnQueryTextLi
         mSearchView.requestFocus();
         view.findViewById(R.id.search_bar).setOnClickListener(v -> mSearchView.setIconified(false));
 
+        mHenshinSearchStyle = new HenshinSearchStyle(activity, view);
+        mHenshinSearchStyle.attach();
+
         return view;
     }
 
@@ -185,7 +189,19 @@ public class SearchFragment extends Fragment implements SearchView.OnQueryTextLi
         if (mSearchFeatureProvider.isSmartSearchRankingEnabled(appContext)) {
             mSearchFeatureProvider.searchRankingWarmup(appContext);
         }
+        if (mHenshinSearchStyle != null) {
+            mHenshinSearchStyle.apply();
+        }
         requery();
+    }
+
+    @Override
+    public void onDestroyView() {
+        if (mHenshinSearchStyle != null) {
+            mHenshinSearchStyle.detach();
+            mHenshinSearchStyle = null;
+        }
+        super.onDestroyView();
     }
 
     @Override
