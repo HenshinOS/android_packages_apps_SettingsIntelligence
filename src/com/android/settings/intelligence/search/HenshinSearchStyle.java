@@ -32,6 +32,7 @@ final class HenshinSearchStyle {
     private static final String MATERIAL_KEY = "henshin_panel_material";
     private static final String STYLE_KEY = "henshin_glass_style";
     private static final String INTENSITY_KEY = "henshin_glass_intensity";
+    private static final String CARD_CORNER_KEY = "henshin_settings_card_corner";
     private static final int DEFAULT_CORNER = 50;
 
     private final Context mContext;
@@ -68,6 +69,7 @@ final class HenshinSearchStyle {
         cr.registerContentObserver(Settings.Secure.getUriFor(MATERIAL_KEY), false, mObserver);
         cr.registerContentObserver(Settings.Secure.getUriFor(STYLE_KEY), false, mObserver);
         cr.registerContentObserver(Settings.Secure.getUriFor(INTENSITY_KEY), false, mObserver);
+        cr.registerContentObserver(Settings.Secure.getUriFor(CARD_CORNER_KEY), false, mObserver);
     }
 
     void detach() {
@@ -103,9 +105,7 @@ final class HenshinSearchStyle {
         int separatorColor = mContext.getColor(R.color.henshin_separator);
         int edgeColor = mContext.getColor(R.color.henshin_glass_edge);
 
-        float cornerDp = solid
-                ? (isBar ? 32f : 26f)
-                : cornerDp(s.corner);
+        float cornerDp = cornerDp(s.corner);
         float cornerPx = cornerDp * density;
 
         if (solid) {
@@ -253,6 +253,8 @@ final class HenshinSearchStyle {
 
     private static Style readStyle(Context context) {
         Style s = new Style();
+        s.corner = Settings.Secure.getInt(
+                context.getContentResolver(), CARD_CORNER_KEY, DEFAULT_CORNER);
         String json = Settings.Secure.getString(context.getContentResolver(), STYLE_KEY);
         if (json == null || json.isEmpty()) {
             int intensity = Settings.Secure.getInt(
@@ -264,7 +266,7 @@ final class HenshinSearchStyle {
         }
         try {
             JSONObject obj = new JSONObject(json);
-            s.corner = obj.optInt("corner", s.corner);
+    
             s.blur = (float) obj.optDouble("blur", s.blur);
             s.brightness = (float) obj.optDouble("brightness", s.brightness);
             s.tint = optColor(obj, "tint");
